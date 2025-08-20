@@ -1,0 +1,62 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html>
+<head>
+<style>
+  body {
+    background: white;
+    transition: background 0.3s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+  }
+
+  .dark {
+    background: black;
+  }
+
+  .switch {
+    width: 50px;
+    height: 25px;
+    background: gray;
+    border-radius: 25px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  .switch::after {
+    content: "";
+    width: 21px;
+    height: 21px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: left 0.3s ease;
+  }
+
+  .dark .switch {
+    background: #444;
+  }
+
+  .dark .switch::after {
+    left: 27px;
+    background: #ddd;
+  }
+</style>
+</head>
+<body>
+
+<div class="switch" onclick="toggleMode()"></div>
+
+<script>
+function toggleMode() {
+  document.body.classList.toggle('dark');
+}
+</script>
+
+</body>
+</html>
